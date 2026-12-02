@@ -283,7 +283,7 @@ section { position: relative; }
 .schedule-venue { margin-top: 48px; border: 1px solid rgba(201,168,76,0.15); background: rgba(255,255,255,0.02); overflow: hidden; }
 .schedule-venue-label { font-size: 10px; letter-spacing: 0.4em; color: var(--gold); padding: 20px 32px 12px; }
 .schedule-venue iframe { display: block; width: 100%; height: 220px; border: 0; filter: grayscale(80%) brightness(0.70) contrast(1.1) hue-rotate(185deg); }
-.schedule-venues { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.schedule-venues { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .schedule-alert { margin-top: 32px; max-width: 720px; padding: 24px 28px; border: 1px solid rgba(201,168,76,0.35); background: linear-gradient(135deg, rgba(201,168,76,0.14), rgba(255,255,255,0.03)); scroll-margin-top: 96px; }
 .schedule-alert-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
 .schedule-alert-label { display: inline-block; margin-bottom: 0; padding: 3px 10px; border: 1px solid rgba(201,168,76,0.45); color: var(--gold2); font-size: 10px; font-weight: 500; letter-spacing: 0.18em; }
@@ -596,6 +596,11 @@ footer { background: var(--navy3); border-top: 1px solid rgba(255,255,255,0.06);
       <div class="schedule-venue">
         <div class="schedule-venue-label">岐阜グランドホテル</div>
         <iframe src="https://maps.google.com/maps?q=岐阜グランドホテル+岐阜市長良648&output=embed&hl=ja&z=11"
+          allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="schedule-venue">
+        <div class="schedule-venue-label">じゅうろくプラザ</div>
+        <iframe src="https://maps.google.com/maps?q=じゅうろくプラザ+岐阜市&output=embed&hl=ja&z=11"
           allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <div class="schedule-venue">
